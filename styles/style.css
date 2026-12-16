@@ -19,7 +19,7 @@ body{
     height: 480px;
     border-radius: 20px;
     overflow: hidden;
-    box-shadow: black;
+    box-shadow: 1px 1px 10px rgba(0, 0, 0, 0.458);
 }
 .panel{
     width: 50%;
